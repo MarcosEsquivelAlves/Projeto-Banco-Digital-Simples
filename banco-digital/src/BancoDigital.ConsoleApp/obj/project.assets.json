@@ -1,11 +1,48 @@
 {
   "version": 3,
   "targets": {
-    "net9.0": {}
+    "net9.0": {
+      "BancoDigital.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "BancoDigital.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/BancoDigital.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BancoDigital.Application.dll": {}
+        }
+      },
+      "BancoDigital.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/BancoDigital.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BancoDigital.Domain.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "BancoDigital.Application/1.0.0": {
+      "type": "project",
+      "path": "../BancoDigital.Application/BancoDigital.Application.csproj",
+      "msbuildProject": "../BancoDigital.Application/BancoDigital.Application.csproj"
+    },
+    "BancoDigital.Domain/1.0.0": {
+      "type": "project",
+      "path": "../BancoDigital.Domain/BancoDigital.Domain.csproj",
+      "msbuildProject": "../BancoDigital.Domain/BancoDigital.Domain.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net9.0": []
+    "net9.0": [
+      "BancoDigital.Application >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\ctca\\.nuget\\packages\\": {}
@@ -13,11 +50,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\banco-digital\\src\\BancoDigital.ConsoleApp\\BancoDigital.ConsoleApp.csproj",
+      "projectUniqueName": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.ConsoleApp\\BancoDigital.ConsoleApp.csproj",
       "projectName": "BancoDigital.ConsoleApp",
-      "projectPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\banco-digital\\src\\BancoDigital.ConsoleApp\\BancoDigital.ConsoleApp.csproj",
+      "projectPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.ConsoleApp\\BancoDigital.ConsoleApp.csproj",
       "packagesPath": "C:\\Users\\ctca\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\banco-digital\\src\\BancoDigital.ConsoleApp\\obj\\",
+      "outputPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.ConsoleApp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ctca\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -31,7 +68,11 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.Application\\BancoDigital.Application.csproj": {
+              "projectPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.Application\\BancoDigital.Application.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

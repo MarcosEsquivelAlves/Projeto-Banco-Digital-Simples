@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\banco-digital\\src\\BancoDigital.Domain\\BancoDigital.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.Domain\\BancoDigital.Domain.csproj",
       "projectName": "BancoDigital.Domain",
-      "projectPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\banco-digital\\src\\BancoDigital.Domain\\BancoDigital.Domain.csproj",
+      "projectPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.Domain\\BancoDigital.Domain.csproj",
       "packagesPath": "C:\\Users\\ctca\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\banco-digital\\src\\BancoDigital.Domain\\obj\\",
+      "outputPath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\src\\BancoDigital.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ctca\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "JrV9Ui9lvrk=",
+  "dgSpecHash": "Zry0p7KmjAQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\banco-digital\\tests\\BancoDigital.Tests\\BancoDigital.Tests.csproj",
+  "projectFilePath": "C:\\Users\\ctca\\My Private Documents\\BancoDigital\\Projeto-Banco-Digital-Simples\\banco-digital\\tests\\BancoDigital.Tests\\BancoDigital.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ctca\\.nuget\\packages\\coverlet.collector\\6.0.2\\coverlet.collector.6.0.2.nupkg.sha512",
     "C:\\Users\\ctca\\.nuget\\packages\\microsoft.codecoverage\\17.12.0\\microsoft.codecoverage.17.12.0.nupkg.sha512",
